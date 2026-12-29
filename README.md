@@ -10,6 +10,9 @@ Building scalable backend systems, autonomous AI companions, and HD-2D games in 
   <a href="https://www.tiktok.com/@g.t.v.kun">
     <img src="https://img.shields.io/badge/TikTok-@g.t.v.kun-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok @g.t.v.kun" />
   </a>
+  <a href="https://www.facebook.com/profile.php?id=61598068677479">
+    <img src="https://img.shields.io/badge/Anima_Page-Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Anima Facebook Page" />
+  </a>
   <a href="https://github.com/Gtvkun-ai?tab=repositories">
     <img src="https://img.shields.io/badge/Repositories-Explore-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repositories" />
   </a>
@@ -31,11 +34,15 @@ Building scalable backend systems, autonomous AI companions, and HD-2D games in 
       </p>
       <ul>
         <li>🔁 <strong>Origin / Inspiration:</strong> Spiritual successor evolved from my earlier public Godot prototype <a href="https://github.com/Gtvkun-ai/ashes-of-a-dying-world"><strong>ashes-of-a-dying-world</strong></a>.</li>
-        <li>🔒 Source code is kept <strong>private</strong> while in active development — follow progress &amp; gameplay clips on TikTok!</li>
+        <li>🔒 Source code is kept <strong>private</strong> while in active development — follow devlogs &amp; gameplay updates on TikTok and Facebook!</li>
       </ul>
       <p>
         <a href="https://www.tiktok.com/@g.t.v.kun">
           <img src="https://img.shields.io/badge/Watch_Devlogs_on_TikTok-@g.t.v.kun-FE2C55?style=for-the-badge&logo=tiktok&logoColor=white" alt="Watch Anima Devlogs on TikTok" />
+        </a>
+        &nbsp;
+        <a href="https://www.facebook.com/profile.php?id=61598068677479">
+          <img src="https://img.shields.io/badge/Follow_Anima_on_Facebook-Official_Page-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Follow Anima on Facebook" />
         </a>
       </p>
     </td>
